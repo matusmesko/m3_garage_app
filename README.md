@@ -1,6 +1,6 @@
 # m3_garage_app
 
-A standalone **LB Phone** application for the [`m3_garages`](../m3_garages) script. In the phone it shows all of a player's vehicles (personal and company), their status, and lets you set a GPS waypoint to the garage.
+A standalone **LB Phone** application for the [`m3_garages`](https://github.com/matusmesko/m3_garages) script. In the phone it shows all of a player's vehicles (personal and company), their status, and lets you set a GPS waypoint to the garage.
 
 Built on the official template: <https://github.com/lbphone/lb-phone-app-template/tree/main/lb-reactts>
 
